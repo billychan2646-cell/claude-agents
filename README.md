@@ -16,3 +16,7 @@
 
 `agent-memory/` 是三個 agent 的長期記憶，複製到 `~/.claude/agent-memory/` 即可沿用。
 注意：記憶裡的檔案路徑（如 `C:\Users\NTPU\Desktop\github 小工具`）是原本那台電腦的，換電腦後請依實際位置修改。
+
+## Skills
+
+`skills/` 是自製 skill，複製到 `~/.claude/skills/` 即可使用。
